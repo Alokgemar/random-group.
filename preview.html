@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>قمة العشوائية 🚗</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+            text-align: center;
+        }
+
+        .overlay {
+            background: rgba(0,0,0,0.6);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-top: 20px;
+        }
+
+        .members {
+            margin-top: 40px;
+            font-size: 25px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            margin: 15px auto;
+            padding: 15px;
+            width: 250px;
+            border-radius: 15px;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 15px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background: orange;
+            color: black;
+        }
+
+        #joke {
+            margin-top: 20px;
+            font-size: 22px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="overlay">
+        <h1>🚗 قمة العشوائية 🚗</h1>
+
+        <div class="members">
+            <div class="card">🔥 زياد - ملك الهبد</div>
+            <div class="card">👑 زينه - اسطورة العشوائيه</div>
+            <div class="card">💀 البربري - أخطر متنمر في الجروب</div>
+        </div>
+
+        <button onclick="randomJoke()">اضغط للضحك 😂</button>
+
+        <div id="joke"></div>
+    </div>
+
+    <script>
+        const jokes = [
+            "زياد حاول يبقى جدي... ضحك 😂",
+            "زينه قالت فكرة... محدش فهم حاجة 🤯",
+            "البربري اختفى فجأة... غالباً بياكل 🍕",
+            "الجروب ده محتاج إشراف نفسي 🧠",
+            "قمة العشوائية = لا منطق لا نظام 😎"
+        ];
+
+        function randomJoke() {
+            const random = Math.floor(Math.random() * jokes.length);
+            document.getElementById("joke").innerText = jokes[random];
+        }
+    </script>
+</body>
+</html>
